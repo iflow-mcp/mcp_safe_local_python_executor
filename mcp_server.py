@@ -75,6 +75,10 @@ async def run_python(
     return response
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     logger.info("Starting MCP server for Python executor")
-    mcp.run(transport='stdio') 
+    mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()
